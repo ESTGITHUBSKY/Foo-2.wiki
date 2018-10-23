@@ -1,3 +1,3 @@
 text here
 
-[Back to Wiki](../)
+[Back to Wiki](../wiki/)
